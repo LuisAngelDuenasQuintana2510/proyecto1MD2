@@ -4,3 +4,4 @@ def Saludo(nombre: str) -> str:
 if  __name__ == "__main__":
     nombre = input("¿Tu nombre?")
     print(Saludo(nombre))
+    print("editar desde GitHub")
